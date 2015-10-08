@@ -19,4 +19,4 @@ Then run the command:
 mvn clean install
 ```
 
-This command will compile Jiffy and run the unit tests to make sure the build is successful. The jars for each can be found in `.../jiffy/{module-name}/target
+This command will compile Jiffy and run the unit tests to make sure the build is successful. The jars for each can be found in `.../jiffy/{module-name}/target`
