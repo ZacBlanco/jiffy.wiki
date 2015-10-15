@@ -1,0 +1,2 @@
+- You should check out the [issues page](https://github.com/ZacBlanco/jiffy/issues) to request features! 
+- You could also use that to collaborate and provide feedback, as well as contribute to make a [pull request](https://github.com/ZacBlanco/jiffy/pulls)
