@@ -3,9 +3,9 @@
 The following is a list of the properties for a Jiffy server with a description for each
 
 - [`jiffy.port`](#jiffy.port)
-- [`jiffy.port.min`](#jiffy.port)
-- [`jiffy.port.max`](#jiffy.port)
-- [`jiffy.protocol`](#jiffy.port)
+- [`jiffy.port.min`](#jiffy.port.min)
+- [`jiffy.port.max`](#jiffy.port.max)
+- [`jiffy.protocol`](#jiffy.protocol)
 
 
 
