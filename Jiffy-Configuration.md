@@ -32,6 +32,8 @@ jiffy.port 4567
  
 Take note that you can comment inside of the file by beginning each line that you wish to comment with the `#`. The file is read line by line and will attempt to set any properties in the file so long as they are valid property names.
 
+It might also be useful to note that there are some properties that can only be set within the configuration file, which cannot be set programatically in the Java implementation.
+
 Then once you created and saved a file for your application you can simply use the `readConfigFile()` method to read your file and populate the configuration properties.
 
 ```java
